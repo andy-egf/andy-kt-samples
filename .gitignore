@@ -1,0 +1,13 @@
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Generated outputs
+output.json
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
